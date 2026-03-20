@@ -1,0 +1,353 @@
+{
+  "AAPL": {
+    "n_total": 1100,
+    "n_train": 880,
+    "n_test": 219,
+    "model_type": "linear",
+    "test_rate": 0.2,
+    "n_features": 5,
+    "selected_feature_names": [
+      "2@volume^1",
+      "1@openc^1",
+      "1@highc^1 lowc^1",
+      "2@openc^1*2@volume^1",
+      "1@lowc^1*2@volume^1"
+    ],
+    "search": {
+      "n_splits": 5,
+      "trials": 2000,
+      "threshold_low": -1.0,
+      "threshold_high": 1.0,
+      "fee_oneway": 0.0005
+    },
+    "best": {
+      "threshold": 0.8784000307256981,
+      "oof_sharpe": 1.1218410374992025,
+      "oof_user_attrs": {
+        "oof_position_rate": 0.015068493150684932,
+        "oof_n_trades": 20,
+        "oof_sharpe": 1.1218410374992025
+      }
+    },
+    "final_train": {
+      "train_sharpe": 0.0,
+      "train_sharpe_buyhold": 0.7561300880508668,
+      "train_position_rate": 0.0,
+      "train_n_trades": 0
+    },
+    "final_test": {
+      "test_sharpe": 0.0,
+      "test_sharpe_buyhold": 1.0857594808482705,
+      "test_position_rate": 0.0,
+      "test_n_trades": 0
+    },
+    "model": {
+      "intercept": 0.5125,
+      "n_nonzero_coef": 5
+    },
+    "model_export": {
+      "model_type": "linear",
+      "ohlcmode": "cdelta",
+      "feature_names": [
+        "2@volume^1",
+        "1@openc^1",
+        "1@highc^1 lowc^1",
+        "2@openc^1*2@volume^1",
+        "1@lowc^1*2@volume^1"
+      ],
+      "coef": [
+        0.021729484143926628,
+        -0.0211474552333083,
+        -0.005187008664222007,
+        0.02878211616474328,
+        0.010354958555530838
+      ],
+      "intercept": 0.5125,
+      "scaler_mean": [
+        26827097.5,
+        -0.07283240205309573,
+        -5.8148825041274055,
+        1127347.1055651815,
+        -89153297.96663633
+      ],
+      "scaler_scale": [
+        9067159.556553839,
+        4.0605353665203285,
+        7.35749722670246,
+        93205471.695236,
+        102354704.06296368
+      ]
+    },
+    "folds": [
+      {
+        "split_idx": 0,
+        "n_train": 150,
+        "n_val": 146,
+        "model_intercept": 0.5,
+        "model_n_nonzero_coef": 5
+      },
+      {
+        "split_idx": 1,
+        "n_train": 296,
+        "n_val": 146,
+        "model_intercept": 0.5067567567567568,
+        "model_n_nonzero_coef": 5
+      },
+      {
+        "split_idx": 2,
+        "n_train": 442,
+        "n_val": 146,
+        "model_intercept": 0.4886877828054299,
+        "model_n_nonzero_coef": 5
+      },
+      {
+        "split_idx": 3,
+        "n_train": 588,
+        "n_val": 146,
+        "model_intercept": 0.4931972789115647,
+        "model_n_nonzero_coef": 5
+      },
+      {
+        "split_idx": 4,
+        "n_train": 734,
+        "n_val": 146,
+        "model_intercept": 0.5122615803814714,
+        "model_n_nonzero_coef": 5
+      }
+    ]
+  },
+  "MSFT": {
+    "n_total": 1100,
+    "n_train": 880,
+    "n_test": 219,
+    "model_type": "linear",
+    "test_rate": 0.2,
+    "n_features": 5,
+    "selected_feature_names": [
+      "2@volume^1",
+      "1@openc^1",
+      "1@highc^1 lowc^1",
+      "2@openc^1*2@volume^1",
+      "1@lowc^1*2@volume^1"
+    ],
+    "search": {
+      "n_splits": 5,
+      "trials": 2000,
+      "threshold_low": -1.0,
+      "threshold_high": 1.0,
+      "fee_oneway": 0.0005
+    },
+    "best": {
+      "threshold": 0.8784000307256981,
+      "oof_sharpe": 1.121840031718299,
+      "oof_user_attrs": {
+        "oof_position_rate": 0.015068493150684932,
+        "oof_n_trades": 20,
+        "oof_sharpe": 1.121840031718299
+      }
+    },
+    "final_train": {
+      "train_sharpe": 0.0,
+      "train_sharpe_buyhold": 0.756129621667956,
+      "train_position_rate": 0.0,
+      "train_n_trades": 0
+    },
+    "final_test": {
+      "test_sharpe": 0.0,
+      "test_sharpe_buyhold": 1.0857598624682148,
+      "test_position_rate": 0.0,
+      "test_n_trades": 0
+    },
+    "model": {
+      "intercept": 0.5125,
+      "n_nonzero_coef": 5
+    },
+    "model_export": {
+      "model_type": "linear",
+      "ohlcmode": "cdelta",
+      "feature_names": [
+        "2@volume^1",
+        "1@openc^1",
+        "1@highc^1 lowc^1",
+        "2@openc^1*2@volume^1",
+        "1@lowc^1*2@volume^1"
+      ],
+      "coef": [
+        0.021729486520009597,
+        -0.02114745792094292,
+        -0.005187004890211439,
+        0.028782116442616395,
+        0.010354959687151232
+      ],
+      "intercept": 0.5125,
+      "scaler_mean": [
+        26827097.5,
+        -0.07283241849114064,
+        -5.814882446640169,
+        1127346.3491494728,
+        -89153297.86046186
+      ],
+      "scaler_scale": [
+        9067159.556553839,
+        4.060535368183409,
+        7.357496717522536,
+        93205470.35509577,
+        102354704.0842432
+      ]
+    },
+    "folds": [
+      {
+        "split_idx": 0,
+        "n_train": 150,
+        "n_val": 146,
+        "model_intercept": 0.5,
+        "model_n_nonzero_coef": 5
+      },
+      {
+        "split_idx": 1,
+        "n_train": 296,
+        "n_val": 146,
+        "model_intercept": 0.5067567567567568,
+        "model_n_nonzero_coef": 5
+      },
+      {
+        "split_idx": 2,
+        "n_train": 442,
+        "n_val": 146,
+        "model_intercept": 0.48868778280542985,
+        "model_n_nonzero_coef": 5
+      },
+      {
+        "split_idx": 3,
+        "n_train": 588,
+        "n_val": 146,
+        "model_intercept": 0.4931972789115646,
+        "model_n_nonzero_coef": 5
+      },
+      {
+        "split_idx": 4,
+        "n_train": 734,
+        "n_val": 146,
+        "model_intercept": 0.5122615803814714,
+        "model_n_nonzero_coef": 5
+      }
+    ]
+  },
+  "BAC": {
+    "n_total": 1100,
+    "n_train": 880,
+    "n_test": 219,
+    "model_type": "linear",
+    "test_rate": 0.2,
+    "n_features": 5,
+    "selected_feature_names": [
+      "2@volume^1",
+      "1@openc^1",
+      "1@highc^1 lowc^1",
+      "2@openc^1*2@volume^1",
+      "1@lowc^1*2@volume^1"
+    ],
+    "search": {
+      "n_splits": 5,
+      "trials": 2000,
+      "threshold_low": -1.0,
+      "threshold_high": 1.0,
+      "fee_oneway": 0.0005
+    },
+    "best": {
+      "threshold": 0.8784000307256981,
+      "oof_sharpe": 1.1218375963486804,
+      "oof_user_attrs": {
+        "oof_position_rate": 0.015068493150684932,
+        "oof_n_trades": 20,
+        "oof_sharpe": 1.1218375963486804
+      }
+    },
+    "final_train": {
+      "train_sharpe": 0.0,
+      "train_sharpe_buyhold": 0.7561298888541778,
+      "train_position_rate": 0.0,
+      "train_n_trades": 0
+    },
+    "final_test": {
+      "test_sharpe": 0.0,
+      "test_sharpe_buyhold": 1.0857592814209172,
+      "test_position_rate": 0.0,
+      "test_n_trades": 0
+    },
+    "model": {
+      "intercept": 0.5125,
+      "n_nonzero_coef": 5
+    },
+    "model_export": {
+      "model_type": "linear",
+      "ohlcmode": "cdelta",
+      "feature_names": [
+        "2@volume^1",
+        "1@openc^1",
+        "1@highc^1 lowc^1",
+        "2@openc^1*2@volume^1",
+        "1@lowc^1*2@volume^1"
+      ],
+      "coef": [
+        0.021729481510700262,
+        -0.021147452994034484,
+        -0.0051870065865463845,
+        0.028782114823362223,
+        0.01035495018246176
+      ],
+      "intercept": 0.5125,
+      "scaler_mean": [
+        26827097.5,
+        -0.07283242569128932,
+        -5.814882575805333,
+        1127345.9059193782,
+        -89153298.78306834
+      ],
+      "scaler_scale": [
+        9067159.556553839,
+        4.060535392465428,
+        7.357496822896615,
+        93205470.66612306,
+        102354702.08408192
+      ]
+    },
+    "folds": [
+      {
+        "split_idx": 0,
+        "n_train": 150,
+        "n_val": 146,
+        "model_intercept": 0.5,
+        "model_n_nonzero_coef": 5
+      },
+      {
+        "split_idx": 1,
+        "n_train": 296,
+        "n_val": 146,
+        "model_intercept": 0.5067567567567568,
+        "model_n_nonzero_coef": 5
+      },
+      {
+        "split_idx": 2,
+        "n_train": 442,
+        "n_val": 146,
+        "model_intercept": 0.48868778280542985,
+        "model_n_nonzero_coef": 5
+      },
+      {
+        "split_idx": 3,
+        "n_train": 588,
+        "n_val": 146,
+        "model_intercept": 0.49319727891156456,
+        "model_n_nonzero_coef": 5
+      },
+      {
+        "split_idx": 4,
+        "n_train": 734,
+        "n_val": 146,
+        "model_intercept": 0.5122615803814714,
+        "model_n_nonzero_coef": 5
+      }
+    ]
+  }
+}
